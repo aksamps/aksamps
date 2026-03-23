@@ -1,8 +1,10 @@
-## Hi there 👋
-
+# About Me👋
+##  🔭 I’m currently working on ...
+- Task1
 <!--
 **aksamps/aksamps** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+emoji cheat sheet -> https://www.webfx.com/tools/emoji-cheat-sheet/
+markdown cheat sheet -> https://www.markdownguide.org/cheat-sheet/
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
